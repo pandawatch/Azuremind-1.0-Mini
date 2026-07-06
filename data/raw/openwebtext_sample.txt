@@ -1,0 +1,7 @@
+the quick brown fox jumps over the lazy dog
+who are you
+I am a friendly assistant
+what is one plus one
+one plus one is two
+hello world from mini llm
+this is a simple local training corpus for mini llm
